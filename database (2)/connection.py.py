@@ -1,57 +1,49 @@
-import mysql.connector
-from mysql.connector import Error
+import pymongo
+from pymongo.errors import ConnectionFailure
 
 # Database configuration
-DB_CONFIG = {
-    'host': 'localhost',          # or your MySQL server IP
-    'user': 'root',               # replace with your MySQL username
-    'password': 'your_password',  # replace with your MySQL password
-    'database': 'AgroSmart'       # make sure schema name matches
-}
+MONGO_URI = 'mongodb://localhost:27017/cropai'
+DB_NAME = 'cropai'
 
 def get_connection():
     """
-    Establish a connection to the MySQL database and return the connection object.
+    Establish a connection to the MongoDB database and return the database object.
     """
     try:
-        conn = mysql.connector.connect(**DB_CONFIG)
-        if conn.is_connected():
-            print("✅ Connected to MySQL database")
-            return conn
-    except Error as e:
-        print(f"❌ Error connecting to MySQL: {e}")
-        return None
+        client = pymongo.MongoClient(MONGO_URI)
+        # The ping command is cheap and does not require auth.
+        client.admin.command('ping')
+        print("✅ Connected to MongoDB database")
+        return client[DB_NAME], client
+    except ConnectionFailure as e:
+        print(f"❌ Error connecting to MongoDB: {e}")
+        return None, None
 
-def close_connection(conn):
+def close_connection(client):
     """
     Close the given database connection.
     """
     try:
-        if conn and conn.is_connected():
-            conn.close()
+        if client:
+            client.close()
             print("🔒 Database connection closed")
-    except Error as e:
+    except Exception as e:
         print(f"❌ Error closing connection: {e}")
 
-# Utility function to get a cursor safely
-def get_cursor(conn):
+def get_collection(db, collection_name):
     """
-    Returns a cursor object from the given connection.
+    Returns a collection from the given database.
     """
-    if conn and conn.is_connected():
-        return conn.cursor()
+    if db is not None:
+        return db[collection_name]
     else:
-        print("❌ Connection is not established.")
+        print("❌ Database object is None.")
         return None
 
 # Example usage
 if __name__ == "__main__":
-    conn = get_connection()
-    if conn:
-        cursor = get_cursor(conn)
-        if cursor:
-            cursor.execute("SHOW TABLES;")
-            tables = cursor.fetchall()
-            print("Tables in AgroSmart:", tables)
-            cursor.close()
-        close_connection(conn)
+    db, client = get_connection()
+    if db is not None:
+        collections = db.list_collection_names()
+        print(f"Collections in {DB_NAME}:", collections)
+        close_connection(client)

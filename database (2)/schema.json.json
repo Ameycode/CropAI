@@ -1,66 +1,94 @@
 {
-  "database": "AgroSmart",
-  "tables": {
+  "database": "cropai",
+  "collections": {
     "users": {
-      "columns": {
-        "user_id": "INT, PK, AUTO_INCREMENT",
-        "username": "VARCHAR(50), UNIQUE, NOT NULL",
-        "email": "VARCHAR(100), UNIQUE, NOT NULL",
-        "password_hash": "VARCHAR(255), NOT NULL",
-        "full_name": "VARCHAR(100), NULL",
-        "role": "ENUM('admin','farmer','guest'), DEFAULT 'farmer'",
-        "created_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP",
-        "updated_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["username", "email", "password_hash"],
+          "properties": {
+            "_id": { "bsonType": "objectId" },
+            "username": { "bsonType": "string", "maxLength": 50 },
+            "email": { "bsonType": "string", "maxLength": 100 },
+            "password_hash": { "bsonType": "string", "maxLength": 255 },
+            "full_name": { "bsonType": ["string", "null"], "maxLength": 100 },
+            "role": { "enum": ["admin", "farmer", "guest"] },
+            "created_at": { "bsonType": "date" },
+            "updated_at": { "bsonType": "date" }
+          }
+        }
       }
     },
     "crops": {
-      "columns": {
-        "crop_id": "INT, PK, AUTO_INCREMENT",
-        "crop_name": "VARCHAR(100), NOT NULL",
-        "type": "VARCHAR(50), NULL",
-        "optimal_n": "INT, NULL",
-        "optimal_p": "INT, NULL",
-        "optimal_k": "INT, NULL",
-        "optimal_ph": "FLOAT, NULL",
-        "optimal_temperature": "FLOAT, NULL",
-        "optimal_humidity": "FLOAT, NULL",
-        "optimal_rainfall": "FLOAT, NULL",
-        "created_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP",
-        "updated_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["crop_name"],
+          "properties": {
+            "_id": { "bsonType": "objectId" },
+            "crop_name": { "bsonType": "string", "maxLength": 100 },
+            "type": { "bsonType": ["string", "null"], "maxLength": 50 },
+            "optimal_n": { "bsonType": ["int", "null"] },
+            "optimal_p": { "bsonType": ["int", "null"] },
+            "optimal_k": { "bsonType": ["int", "null"] },
+            "optimal_ph": { "bsonType": ["double", "null"] },
+            "optimal_temperature": { "bsonType": ["double", "null"] },
+            "optimal_humidity": { "bsonType": ["double", "null"] },
+            "optimal_rainfall": { "bsonType": ["double", "null"] },
+            "created_at": { "bsonType": "date" },
+            "updated_at": { "bsonType": "date" }
+          }
+        }
       }
     },
     "crop_yield": {
-      "columns": {
-        "id": "INT, PK, AUTO_INCREMENT",
-        "user_id": "INT, FK -> users(user_id)",
-        "crop_name": "VARCHAR(50), NULL",
-        "area": "FLOAT, NULL",
-        "production": "FLOAT, NULL",
-        "yield": "FLOAT, NULL",
-        "created_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP"
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["user_id"],
+          "properties": {
+            "_id": { "bsonType": "objectId" },
+            "user_id": { "bsonType": "objectId" },
+            "crop_name": { "bsonType": ["string", "null"], "maxLength": 50 },
+            "area": { "bsonType": ["double", "null"] },
+            "production": { "bsonType": ["double", "null"] },
+            "yield": { "bsonType": ["double", "null"] },
+            "created_at": { "bsonType": "date" }
+          }
+        }
       }
     },
     "crop_recommendation": {
-      "columns": {
-        "id": "INT, PK, AUTO_INCREMENT",
-        "nitrogen": "FLOAT",
-        "phosphorus": "FLOAT",
-        "potassium": "FLOAT",
-        "temperature": "FLOAT",
-        "humidity": "FLOAT",
-        "ph": "FLOAT",
-        "rainfall": "FLOAT",
-        "recommended_crop": "VARCHAR(50)",
-        "created_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP"
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "properties": {
+            "_id": { "bsonType": "objectId" },
+            "nitrogen": { "bsonType": ["double", "int"] },
+            "phosphorus": { "bsonType": ["double", "int"] },
+            "potassium": { "bsonType": ["double", "int"] },
+            "temperature": { "bsonType": "double" },
+            "humidity": { "bsonType": "double" },
+            "ph": { "bsonType": "double" },
+            "rainfall": { "bsonType": "double" },
+            "recommended_crop": { "bsonType": "string", "maxLength": 50 },
+            "created_at": { "bsonType": "date" }
+          }
+        }
       }
     },
     "disease_detection": {
-      "columns": {
-        "id": "INT, PK, AUTO_INCREMENT",
-        "image_path": "VARCHAR(255)",
-        "predicted_disease": "VARCHAR(50)",
-        "confidence": "FLOAT",
-        "created_at": "TIMESTAMP, DEFAULT CURRENT_TIMESTAMP"
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "properties": {
+            "_id": { "bsonType": "objectId" },
+            "image_path": { "bsonType": "string", "maxLength": 255 },
+            "predicted_disease": { "bsonType": "string", "maxLength": 50 },
+            "confidence": { "bsonType": "double" },
+            "created_at": { "bsonType": "date" }
+          }
+        }
       }
     }
   }

@@ -1,31 +1,31 @@
 // Application Data
 const appData = {
   crops_dataset: [
-    {"crop": "rice", "N": 56.6, "P": 38.95, "K": 27.02, "pH": 6.3, "rainfall": 446.5, "temperature": 33.0, "humidity": 73.0},
-    {"crop": "wheat", "N": 45.2, "P": 35.8, "K": 42.1, "pH": 7.1, "rainfall": 650.3, "temperature": 22.5, "humidity": 65.2},
-    {"crop": "cotton", "N": 83.32, "P": 76.93, "K": 40.04, "pH": 8.0, "rainfall": 932.2, "temperature": 34.2, "humidity": 60.2},
-    {"crop": "tomato", "N": 39.03, "P": 35.60, "K": 44.13, "pH": 6.2, "rainfall": 787.8, "temperature": 27.3, "humidity": 79.1},
-    {"crop": "potato", "N": 28.5, "P": 42.3, "K": 38.7, "pH": 6.5, "rainfall": 580.4, "temperature": 20.8, "humidity": 72.5}
+    { "crop": "rice", "N": 56.6, "P": 38.95, "K": 27.02, "pH": 6.3, "rainfall": 446.5, "temperature": 33.0, "humidity": 73.0 },
+    { "crop": "wheat", "N": 45.2, "P": 35.8, "K": 42.1, "pH": 7.1, "rainfall": 650.3, "temperature": 22.5, "humidity": 65.2 },
+    { "crop": "cotton", "N": 83.32, "P": 76.93, "K": 40.04, "pH": 8.0, "rainfall": 932.2, "temperature": 34.2, "humidity": 60.2 },
+    { "crop": "tomato", "N": 39.03, "P": 35.60, "K": 44.13, "pH": 6.2, "rainfall": 787.8, "temperature": 27.3, "humidity": 79.1 },
+    { "crop": "potato", "N": 28.5, "P": 42.3, "K": 38.7, "pH": 6.5, "rainfall": 580.4, "temperature": 20.8, "humidity": 72.5 }
   ],
   market_prices: [
-    {"crop": "rice", "price": 2443.26, "trend": "+5.2%", "market": "Delhi"},
-    {"crop": "wheat", "price": 2167.25, "trend": "+2.1%", "market": "Mumbai"}, 
-    {"crop": "cotton", "price": 5906.01, "trend": "-1.8%", "market": "Bangalore"},
-    {"crop": "tomato", "price": 2000.50, "trend": "+8.5%", "market": "Chennai"},
-    {"crop": "potato", "price": 1200.75, "trend": "-3.2%", "market": "Kolkata"}
+    { "crop": "rice", "price": 2443.26, "trend": "+5.2%", "market": "Delhi" },
+    { "crop": "wheat", "price": 2167.25, "trend": "+2.1%", "market": "Mumbai" },
+    { "crop": "cotton", "price": 5906.01, "trend": "-1.8%", "market": "Bangalore" },
+    { "crop": "tomato", "price": 2000.50, "trend": "+8.5%", "market": "Chennai" },
+    { "crop": "potato", "price": 1200.75, "trend": "-3.2%", "market": "Kolkata" }
   ],
   weather_data: [
-    {"city": "Delhi", "temp_max": 28.3, "temp_min": 20.3, "humidity": 64.0, "rainfall": 21.3, "condition": "Sunny"},
-    {"city": "Mumbai", "temp_max": 30.4, "temp_min": 22.4, "humidity": 83.8, "rainfall": 34.0, "condition": "Rainy"},
-    {"city": "Bangalore", "temp_max": 27.5, "temp_min": 19.5, "humidity": 73.1, "rainfall": 12.9, "condition": "Partly Cloudy"},
-    {"city": "Chennai", "temp_max": 34.4, "temp_min": 26.4, "humidity": 80.7, "rainfall": 29.8, "condition": "Sunny"},
-    {"city": "Hyderabad", "temp_max": 32.1, "temp_min": 24.2, "humidity": 70.5, "rainfall": 18.7, "condition": "Sunny"},
-    {"city": "Ahmedabad", "temp_max": 35.0, "temp_min": 25.0, "humidity": 60.0, "rainfall": 10.2, "condition": "Sunny"},
-    {"city": "Pune", "temp_max": 29.8, "temp_min": 21.3, "humidity": 68.2, "rainfall": 15.4, "condition": "Partly Cloudy"},
-    {"city": "Kolkata", "temp_max": 31.5, "temp_min": 24.8, "humidity": 78.9, "rainfall": 27.6, "condition": "Rainy"},
-    {"city": "Jaipur", "temp_max": 36.2, "temp_min": 26.1, "humidity": 55.3, "rainfall": 8.9, "condition": "Sunny"},
-  {"city": "Lucknow", "temp_max": 33.7, "temp_min": 23.5, "humidity": 65.7, "rainfall": 13.8, "condition": "Sunny"},
-  {"city": "Visakhapatnam", "temp_max": 31.2, "temp_min": 25.6, "humidity": 77.4, "rainfall": 22.1, "condition": "Partly Cloudy"}
+    { "city": "Delhi", "temp_max": 28.3, "temp_min": 20.3, "humidity": 64.0, "rainfall": 21.3, "condition": "Sunny" },
+    { "city": "Mumbai", "temp_max": 30.4, "temp_min": 22.4, "humidity": 83.8, "rainfall": 34.0, "condition": "Rainy" },
+    { "city": "Bangalore", "temp_max": 27.5, "temp_min": 19.5, "humidity": 73.1, "rainfall": 12.9, "condition": "Partly Cloudy" },
+    { "city": "Chennai", "temp_max": 34.4, "temp_min": 26.4, "humidity": 80.7, "rainfall": 29.8, "condition": "Sunny" },
+    { "city": "Hyderabad", "temp_max": 32.1, "temp_min": 24.2, "humidity": 70.5, "rainfall": 18.7, "condition": "Sunny" },
+    { "city": "Ahmedabad", "temp_max": 35.0, "temp_min": 25.0, "humidity": 60.0, "rainfall": 10.2, "condition": "Sunny" },
+    { "city": "Pune", "temp_max": 29.8, "temp_min": 21.3, "humidity": 68.2, "rainfall": 15.4, "condition": "Partly Cloudy" },
+    { "city": "Kolkata", "temp_max": 31.5, "temp_min": 24.8, "humidity": 78.9, "rainfall": 27.6, "condition": "Rainy" },
+    { "city": "Jaipur", "temp_max": 36.2, "temp_min": 26.1, "humidity": 55.3, "rainfall": 8.9, "condition": "Sunny" },
+    { "city": "Lucknow", "temp_max": 33.7, "temp_min": 23.5, "humidity": 65.7, "rainfall": 13.8, "condition": "Sunny" },
+    { "city": "Visakhapatnam", "temp_max": 31.2, "temp_min": 25.6, "humidity": 77.4, "rainfall": 22.1, "condition": "Partly Cloudy" }
   ],
   crop_information: [
     {
@@ -38,17 +38,17 @@ const appData = {
       "tips": "Prepare nursery beds, Transplant after 25-30 days, Maintain water level, Apply fertilizers in splits"
     },
     {
-      "crop": "wheat", 
+      "crop": "wheat",
       "name": "Wheat",
       "season": "Rabi",
-      "duration": "120-150 days", 
+      "duration": "120-150 days",
       "yield": "35-50 quintals/hectare",
       "description": "Wheat is a major cereal grain and staple food crop grown in temperate regions.",
       "tips": "Sow in October-November, Use certified seeds, Apply irrigation at critical stages, Control weeds timely"
     },
     {
       "crop": "cotton",
-      "name": "Cotton", 
+      "name": "Cotton",
       "season": "Kharif",
       "duration": "180-200 days",
       "yield": "15-25 quintals/hectare",
@@ -76,15 +76,15 @@ const appData = {
   ],
   success_metrics: {
     "farmers_helped": "75,000+",
-    "yield_improvement": "18%", 
+    "yield_improvement": "18%",
     "cost_reduction": "22%",
     "water_savings": "30%",
     "revenue_increase": "₹45,000",
     "app_rating": "4.8/5"
   },
   states: [
-    "Uttar Pradesh", "Punjab", "Haryana", "Rajasthan", "Maharashtra", 
-    "Madhya Pradesh", "Karnataka", "Andhra Pradesh", "Tamil Nadu", 
+    "Uttar Pradesh", "Punjab", "Haryana", "Rajasthan", "Maharashtra",
+    "Madhya Pradesh", "Karnataka", "Andhra Pradesh", "Tamil Nadu",
     "West Bengal", "Bihar", "Gujarat", "Odisha", "Kerala"
   ]
 };
@@ -97,10 +97,9 @@ let impactChart = null;
 let isVoiceActive = false;
 
 // Initialize Application
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
   console.log('DOM loaded, initializing app...');
   initializeApp();
-  setupDiseaseDetection();
 });
 
 function initializeApp() {
@@ -117,126 +116,126 @@ function initializeApp() {
   // Initialize with home section active
   navigateToSection('home');
   console.log('App initialized successfully');
-// Disease Detection Logic
-function setupDiseaseDetection() {
-  const diseaseForm = document.getElementById('diseaseForm');
-  const diseaseImageInput = document.getElementById('diseaseImage');
-  const diseasePreview = document.getElementById('diseasePreview');
-  const diseaseResult = document.getElementById('diseaseResult');
-  const diseaseLabel = document.getElementById('diseaseLabel');
-  const diseaseDescription = document.getElementById('diseaseDescription');
-  const diseaseInfoPara = document.getElementById('diseaseInfoPara');
-  const loadingSpinner = document.getElementById('diseaseLoadingSpinner');
+  // Disease Detection Logic
+  function setupDiseaseDetection() {
+    const diseaseForm = document.getElementById('diseaseForm');
+    const diseaseImageInput = document.getElementById('diseaseImage');
+    const diseasePreview = document.getElementById('diseasePreview');
+    const diseaseResult = document.getElementById('diseaseResult');
+    const diseaseLabel = document.getElementById('diseaseLabel');
+    const diseaseDescription = document.getElementById('diseaseDescription');
+    const diseaseInfoPara = document.getElementById('diseaseInfoPara');
+    const loadingSpinner = document.getElementById('diseaseLoadingSpinner');
 
-  if (diseaseImageInput) {
-    diseaseImageInput.addEventListener('change', function(e) {
-      const file = e.target.files[0];
-      if (file) {
-        const reader = new FileReader();
-        reader.onload = function(ev) {
-          diseasePreview.innerHTML = `<img src="${ev.target.result}" alt="Leaf Preview" class="disease-img-preview" style="max-width: 300px; border-radius: 8px; box-shadow: 0 2px 8px #ccc;" />`;
-        };
-        reader.readAsDataURL(file);
-      } else {
-        diseasePreview.innerHTML = '';
-      }
-    });
-  }
-
-  if (diseaseForm) {
-    diseaseForm.addEventListener('submit', function(e) {
-      e.preventDefault();
-      const file = diseaseImageInput.files[0];
-      if (!file) {
-        alert('Please upload a leaf image.');
-        return;
-      }
-      diseaseResult.classList.add('hidden');
-      loadingSpinner.classList.remove('hidden');
-      const formData = new FormData();
-      formData.append('image', file);
-      fetch('/api/disease', {
-        method: 'POST',
-        body: formData
-      })
-      .then(response => response.json())
-      .then(data => {
-        loadingSpinner.classList.add('hidden');
-        if (data.label) {
-          diseaseLabel.textContent = data.label;
-          // Disease descriptions database
-          const diseaseDescriptions = {
-            "Apple - Apple Scab": "Apple scab is a fungal disease caused by Venturia inaequalis. It creates dark, scabby lesions on leaves and fruit, reducing yield and quality. Control by removing fallen leaves and applying fungicides in early spring.",
-            "Apple - Black Rot": "Black rot, caused by Botryosphaeria obtusa, affects apples with dark, sunken spots and fruit decay. Prune infected branches and use copper-based fungicides to prevent spread.",
-            "Apple - Cedar Apple Rust": "Cedar apple rust is a fungal disease causing yellow-orange spots on apple leaves. Remove nearby cedar trees and apply fungicides at bud break for effective control.",
-            "Apple - Healthy": "No visible symptoms of disease. Your apple plant is healthy. Continue regular care and monitoring.",
-            "Blueberry - Healthy": "No visible symptoms of disease. Your blueberry plant is healthy. Continue regular care and monitoring.",
-            "Cherry (Sour) - Powdery Mildew": "Powdery mildew appears as white powdery spots on cherry leaves and stems. Improve air circulation and use sulfur-based fungicides to manage the disease.",
-            "Cherry (Sour) - Healthy": "No visible symptoms of disease. Your cherry plant is healthy. Continue regular care and monitoring.",
-            "Corn (Maize) - Cercospora Leaf Spot / Gray Leaf Spot": "Gray leaf spot, caused by Cercospora zeae-maydis, creates rectangular gray lesions on corn leaves. Rotate crops and use resistant varieties to reduce impact.",
-            "Corn (Maize) - Common Rust": "Common rust causes reddish-brown pustules on corn leaves. Remove infected leaves and apply fungicides to control the disease.",
-            "Corn (Maize) - Northern Leaf Blight": "Northern leaf blight causes long, gray-green lesions on corn leaves. Rotate crops and use resistant varieties for management.",
-            "Corn (Maize) - Healthy": "No visible symptoms of disease. Your corn plant is healthy. Continue regular care and monitoring.",
-            "Grape - Black Rot": "Black rot, caused by Guignardia bidwellii, affects grapes with dark, sunken spots and fruit decay. Prune infected branches and use fungicides to prevent spread.",
-            "Grape - Esca (Black Measles)": "Esca, or black measles, is a complex grapevine disease causing leaf discoloration and fruit shriveling. Remove infected wood and avoid vine stress.",
-            "Grape - Leaf Blight (Isariopsis Leaf Spot)": "Isariopsis leaf spot causes brown, angular spots on grape leaves. Remove affected leaves and apply fungicides for control.",
-            "Grape - Healthy": "No visible symptoms of disease. Your grapevine is healthy. Continue regular care and monitoring.",
-            "Orange - Citrus Greening (HLB)": "Citrus greening (HLB) is a bacterial disease causing yellow shoots, misshapen fruit, and tree decline. Control psyllid vectors and remove infected trees.",
-            "Peach - Bacterial Spot": "Bacterial spot causes water-soaked lesions and leaf drop in peaches. Avoid overhead watering and use copper-based sprays for management.",
-            "Peach - Healthy": "No visible symptoms of disease. Your peach tree is healthy. Continue regular care and monitoring.",
-            "Pepper (Bell) - Bacterial Spot": "Bacterial spot leads to water-soaked lesions and leaf drop in bell peppers. Avoid overhead watering and use copper-based sprays.",
-            "Pepper (Bell) - Healthy": "No visible symptoms of disease. Your bell pepper plant is healthy. Continue regular care and monitoring.",
-            "Potato - Early Blight": "Early blight, caused by Alternaria solani, creates concentric rings on potato leaves and stems. Remove infected leaves and rotate crops regularly.",
-            "Potato - Late Blight": "Late blight, caused by Phytophthora infestans, causes water-soaked lesions and rapid plant decay in potatoes. Remove infected plants and apply fungicides promptly.",
-            "Potato - Healthy": "No visible symptoms of disease. Your potato plant is healthy. Continue regular care and monitoring.",
-            "Raspberry - Healthy": "No visible symptoms of disease. Your raspberry plant is healthy. Continue regular care and monitoring.",
-            "Soybean - Healthy": "No visible symptoms of disease. Your soybean plant is healthy. Continue regular care and monitoring.",
-            "Squash - Powdery Mildew": "Powdery mildew appears as white powdery spots on squash leaves and stems. Improve air circulation and use sulfur-based fungicides.",
-            "Strawberry - Leaf Scorch": "Leaf scorch causes reddish-brown spots and leaf drying in strawberries. Remove affected leaves and use resistant varieties.",
-            "Strawberry - Healthy": "No visible symptoms of disease. Your strawberry plant is healthy. Continue regular care and monitoring.",
-            "Tomato - Bacterial Spot": "Bacterial spot leads to water-soaked lesions and leaf drop in tomatoes. Avoid overhead watering and use copper-based sprays.",
-            "Tomato - Early Blight": "Early blight, caused by Alternaria solani, creates concentric rings on tomato leaves and fruit. Remove infected leaves and rotate crops regularly.",
-            "Tomato - Late Blight": "Late blight, caused by Phytophthora infestans, causes water-soaked lesions and rapid plant decay in tomatoes. Remove infected plants and apply fungicides promptly.",
-            "Tomato - Leaf Mold": "Leaf mold causes yellow spots and fuzzy growth on tomato leaves. Improve air circulation and use fungicides for control.",
-            "Tomato - Septoria Leaf Spot": "Septoria leaf spot causes small, dark spots with yellow halos on tomato leaves. Remove affected leaves and use fungicides.",
-            "Tomato - Spider Mites / Two-Spotted Spider Mite": "Spider mites cause stippling and webbing on tomato leaves. Spray with water and use miticides if needed.",
-            "Tomato - Target Spot": "Target spot causes circular lesions with concentric rings on tomato leaves. Remove infected leaves and apply fungicides.",
-            "Tomato - Yellow Leaf Curl Virus": "Yellow leaf curl virus causes leaf curling and yellowing in tomatoes. Control whiteflies and use virus-resistant varieties.",
-            "Tomato - Mosaic Virus": "Mosaic virus causes mottled, distorted leaves in tomatoes. Remove infected plants and control aphids.",
-            "Tomato - Healthy": "No visible symptoms of disease. Your tomato plant is healthy. Continue regular care and monitoring."
+    if (diseaseImageInput) {
+      diseaseImageInput.addEventListener('change', function (e) {
+        const file = e.target.files[0];
+        if (file) {
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            diseasePreview.innerHTML = `<img src="${ev.target.result}" alt="Leaf Preview" class="disease-img-preview" style="max-width: 300px; border-radius: 8px; box-shadow: 0 2px 8px #ccc;" />`;
           };
-          // Normalize label for robust mapping
-          const normalizedLabel = (data.label || '').trim();
-          const description = diseaseDescriptions[normalizedLabel];
-          console.log('Disease label:', normalizedLabel, '| Description:', description);
-          diseaseDescription.innerHTML = `<p style='margin:0;'>${description ? description : 'No description available for this disease.'}</p>`;
-          diseaseInfoPara.textContent = '';
-          diseaseResult.classList.remove('hidden');
+          reader.readAsDataURL(file);
         } else {
-          diseaseLabel.textContent = 'No disease detected.';
-          diseaseDescription.textContent = '';
-          diseaseInfoPara.textContent = '';
-          diseaseResult.classList.remove('hidden');
+          diseasePreview.innerHTML = '';
         }
-      })
-      .catch(err => {
-        loadingSpinner.classList.add('hidden');
-        diseaseLabel.textContent = 'Error detecting disease.';
-        diseaseDescription.textContent = '';
-        diseaseResult.classList.remove('hidden');
-        console.error('Disease detection error:', err);
       });
-    });
+    }
+
+    if (diseaseForm) {
+      diseaseForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const file = diseaseImageInput.files[0];
+        if (!file) {
+          alert('Please upload a leaf image.');
+          return;
+        }
+        diseaseResult.classList.add('hidden');
+        loadingSpinner.classList.remove('hidden');
+        const formData = new FormData();
+        formData.append('image', file);
+        fetch('/api/disease', {
+          method: 'POST',
+          body: formData
+        })
+          .then(response => response.json())
+          .then(data => {
+            loadingSpinner.classList.add('hidden');
+            if (data.label) {
+              diseaseLabel.textContent = data.label;
+              // Disease descriptions database
+              const diseaseDescriptions = {
+                "Apple - Apple Scab": "Apple scab is a fungal disease caused by Venturia inaequalis. It creates dark, scabby lesions on leaves and fruit, reducing yield and quality. Control by removing fallen leaves and applying fungicides in early spring.",
+                "Apple - Black Rot": "Black rot, caused by Botryosphaeria obtusa, affects apples with dark, sunken spots and fruit decay. Prune infected branches and use copper-based fungicides to prevent spread.",
+                "Apple - Cedar Apple Rust": "Cedar apple rust is a fungal disease causing yellow-orange spots on apple leaves. Remove nearby cedar trees and apply fungicides at bud break for effective control.",
+                "Apple - Healthy": "No visible symptoms of disease. Your apple plant is healthy. Continue regular care and monitoring.",
+                "Blueberry - Healthy": "No visible symptoms of disease. Your blueberry plant is healthy. Continue regular care and monitoring.",
+                "Cherry (Sour) - Powdery Mildew": "Powdery mildew appears as white powdery spots on cherry leaves and stems. Improve air circulation and use sulfur-based fungicides to manage the disease.",
+                "Cherry (Sour) - Healthy": "No visible symptoms of disease. Your cherry plant is healthy. Continue regular care and monitoring.",
+                "Corn (Maize) - Cercospora Leaf Spot / Gray Leaf Spot": "Gray leaf spot, caused by Cercospora zeae-maydis, creates rectangular gray lesions on corn leaves. Rotate crops and use resistant varieties to reduce impact.",
+                "Corn (Maize) - Common Rust": "Common rust causes reddish-brown pustules on corn leaves. Remove infected leaves and apply fungicides to control the disease.",
+                "Corn (Maize) - Northern Leaf Blight": "Northern leaf blight causes long, gray-green lesions on corn leaves. Rotate crops and use resistant varieties for management.",
+                "Corn (Maize) - Healthy": "No visible symptoms of disease. Your corn plant is healthy. Continue regular care and monitoring.",
+                "Grape - Black Rot": "Black rot, caused by Guignardia bidwellii, affects grapes with dark, sunken spots and fruit decay. Prune infected branches and use fungicides to prevent spread.",
+                "Grape - Esca (Black Measles)": "Esca, or black measles, is a complex grapevine disease causing leaf discoloration and fruit shriveling. Remove infected wood and avoid vine stress.",
+                "Grape - Leaf Blight (Isariopsis Leaf Spot)": "Isariopsis leaf spot causes brown, angular spots on grape leaves. Remove affected leaves and apply fungicides for control.",
+                "Grape - Healthy": "No visible symptoms of disease. Your grapevine is healthy. Continue regular care and monitoring.",
+                "Orange - Citrus Greening (HLB)": "Citrus greening (HLB) is a bacterial disease causing yellow shoots, misshapen fruit, and tree decline. Control psyllid vectors and remove infected trees.",
+                "Peach - Bacterial Spot": "Bacterial spot causes water-soaked lesions and leaf drop in peaches. Avoid overhead watering and use copper-based sprays for management.",
+                "Peach - Healthy": "No visible symptoms of disease. Your peach tree is healthy. Continue regular care and monitoring.",
+                "Pepper (Bell) - Bacterial Spot": "Bacterial spot leads to water-soaked lesions and leaf drop in bell peppers. Avoid overhead watering and use copper-based sprays.",
+                "Pepper (Bell) - Healthy": "No visible symptoms of disease. Your bell pepper plant is healthy. Continue regular care and monitoring.",
+                "Potato - Early Blight": "Early blight, caused by Alternaria solani, creates concentric rings on potato leaves and stems. Remove infected leaves and rotate crops regularly.",
+                "Potato - Late Blight": "Late blight, caused by Phytophthora infestans, causes water-soaked lesions and rapid plant decay in potatoes. Remove infected plants and apply fungicides promptly.",
+                "Potato - Healthy": "No visible symptoms of disease. Your potato plant is healthy. Continue regular care and monitoring.",
+                "Raspberry - Healthy": "No visible symptoms of disease. Your raspberry plant is healthy. Continue regular care and monitoring.",
+                "Soybean - Healthy": "No visible symptoms of disease. Your soybean plant is healthy. Continue regular care and monitoring.",
+                "Squash - Powdery Mildew": "Powdery mildew appears as white powdery spots on squash leaves and stems. Improve air circulation and use sulfur-based fungicides.",
+                "Strawberry - Leaf Scorch": "Leaf scorch causes reddish-brown spots and leaf drying in strawberries. Remove affected leaves and use resistant varieties.",
+                "Strawberry - Healthy": "No visible symptoms of disease. Your strawberry plant is healthy. Continue regular care and monitoring.",
+                "Tomato - Bacterial Spot": "Bacterial spot leads to water-soaked lesions and leaf drop in tomatoes. Avoid overhead watering and use copper-based sprays.",
+                "Tomato - Early Blight": "Early blight, caused by Alternaria solani, creates concentric rings on tomato leaves and fruit. Remove infected leaves and rotate crops regularly.",
+                "Tomato - Late Blight": "Late blight, caused by Phytophthora infestans, causes water-soaked lesions and rapid plant decay in tomatoes. Remove infected plants and apply fungicides promptly.",
+                "Tomato - Leaf Mold": "Leaf mold causes yellow spots and fuzzy growth on tomato leaves. Improve air circulation and use fungicides for control.",
+                "Tomato - Septoria Leaf Spot": "Septoria leaf spot causes small, dark spots with yellow halos on tomato leaves. Remove affected leaves and use fungicides.",
+                "Tomato - Spider Mites / Two-Spotted Spider Mite": "Spider mites cause stippling and webbing on tomato leaves. Spray with water and use miticides if needed.",
+                "Tomato - Target Spot": "Target spot causes circular lesions with concentric rings on tomato leaves. Remove infected leaves and apply fungicides.",
+                "Tomato - Yellow Leaf Curl Virus": "Yellow leaf curl virus causes leaf curling and yellowing in tomatoes. Control whiteflies and use virus-resistant varieties.",
+                "Tomato - Mosaic Virus": "Mosaic virus causes mottled, distorted leaves in tomatoes. Remove infected plants and control aphids.",
+                "Tomato - Healthy": "No visible symptoms of disease. Your tomato plant is healthy. Continue regular care and monitoring."
+              };
+              // Normalize label for robust mapping
+              const normalizedLabel = (data.label || '').trim();
+              const description = diseaseDescriptions[normalizedLabel];
+              console.log('Disease label:', normalizedLabel, '| Description:', description);
+              diseaseDescription.innerHTML = `<p style='margin:0;'>${description ? description : 'No description available for this disease.'}</p>`;
+              diseaseInfoPara.textContent = '';
+              diseaseResult.classList.remove('hidden');
+            } else {
+              diseaseLabel.textContent = 'No disease detected.';
+              diseaseDescription.textContent = '';
+              diseaseInfoPara.textContent = '';
+              diseaseResult.classList.remove('hidden');
+            }
+          })
+          .catch(err => {
+            loadingSpinner.classList.add('hidden');
+            diseaseLabel.textContent = 'Error detecting disease.';
+            diseaseDescription.textContent = '';
+            diseaseResult.classList.remove('hidden');
+            console.error('Disease detection error:', err);
+          });
+      });
+    }
   }
-}
 }
 
 // Navigation System
 function setupNavigation() {
   console.log('Setting up navigation...');
-  
+
   // Use event delegation for better compatibility
-  document.addEventListener('click', function(e) {
+  document.addEventListener('click', function (e) {
     // Handle navigation links
     if (e.target.matches('[data-section]') || e.target.closest('[data-section]')) {
       e.preventDefault();
@@ -249,13 +248,13 @@ function setupNavigation() {
       return false;
     }
   });
-  
+
   console.log('Navigation setup complete');
 }
 
 function navigateToSection(sectionId) {
   console.log('Navigating to section:', sectionId);
-  
+
   // Hide all sections
   const sections = document.querySelectorAll('.section');
   sections.forEach(section => {
@@ -284,7 +283,7 @@ function navigateToSection(sectionId) {
         setupWeatherDashboard();
       }
     }, 100);
-    
+
     // Scroll to top
     window.scrollTo({ top: 0, behavior: 'smooth' });
   } else {
@@ -294,7 +293,7 @@ function navigateToSection(sectionId) {
 
 function updateNavigationState(activeSection) {
   console.log('Updating navigation state for:', activeSection);
-  
+
   // Update desktop nav
   const navLinks = document.querySelectorAll('.nav-link');
   navLinks.forEach(link => {
@@ -317,7 +316,7 @@ function updateNavigationState(activeSection) {
 // Form Setup and Validation
 function setupForms() {
   console.log('Setting up forms...');
-  
+
   const cropForm = document.getElementById('cropForm');
   if (cropForm) {
     cropForm.addEventListener('submit', handleCropRecommendation);
@@ -329,12 +328,12 @@ function setupForms() {
 
 function populateStateDropdown() {
   console.log('Populating state dropdown...');
-  
+
   const stateSelect = document.getElementById('state');
   if (stateSelect) {
     // Clear existing options
     stateSelect.innerHTML = '<option value="">Select State</option>';
-    
+
     // Add state options
     appData.states.forEach(state => {
       const option = document.createElement('option');
@@ -342,7 +341,7 @@ function populateStateDropdown() {
       option.textContent = state;
       stateSelect.appendChild(option);
     });
-    
+
     console.log('State dropdown populated with', appData.states.length, 'states');
   } else {
     console.error('State dropdown not found');
@@ -352,7 +351,7 @@ function populateStateDropdown() {
 function handleCropRecommendation(e) {
   e.preventDefault();
   console.log('Form submitted, processing crop recommendation...');
-  
+
   // Get form values
   const nitrogenEl = document.getElementById('nitrogen');
   const phosphorusEl = document.getElementById('phosphorus');
@@ -362,13 +361,13 @@ function handleCropRecommendation(e) {
   const humidityEl = document.getElementById('humidity');
   const rainfallEl = document.getElementById('rainfall');
   const stateEl = document.getElementById('state');
-  
+
   if (!nitrogenEl || !phosphorusEl || !potassiumEl || !phEl || !temperatureEl || !humidityEl || !rainfallEl || !stateEl) {
     console.error('Form elements not found');
     alert('Form elements not found. Please refresh the page.');
     return;
   }
-  
+
   const formData = {
     N: parseFloat(nitrogenEl.value),
     P: parseFloat(phosphorusEl.value),
@@ -413,30 +412,30 @@ function handleCropRecommendation(e) {
       },
       body: JSON.stringify(payload)
     })
-    .then(response => response.json())
-    .then(data => {
-      if (data.recommendation) {
-        // If backend returns a string, display it directly
-        displayRecommendations([{ name: data.recommendation }]);
-      } else {
-        alert('No recommendation found. Please check your input.');
-      }
-    })
-    .catch(err => {
-      console.error('Error fetching recommendation:', err);
-      alert('Error fetching recommendation. Please try again.');
-    })
-    .finally(() => {
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = originalText;
-      spinner && spinner.classList.add('hidden');
-    });
+      .then(response => response.json())
+      .then(data => {
+        if (data.recommendation) {
+          // If backend returns a string, display it directly
+          displayRecommendations([{ name: data.recommendation }]);
+        } else {
+          alert('No recommendation found. Please check your input.');
+        }
+      })
+      .catch(err => {
+        console.error('Error fetching recommendation:', err);
+        alert('Error fetching recommendation. Please try again.');
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+        spinner && spinner.classList.add('hidden');
+      });
   }
 }
 
 function getCropRecommendations(userInput) {
   console.log('Calculating crop recommendations for:', userInput);
-  
+
   const scores = appData.crops_dataset.map(crop => {
     let score = 0;
 
@@ -474,14 +473,14 @@ function getCropRecommendations(userInput) {
       ...appData.crop_information.find(info => info.crop === item.crop),
       marketPrice: appData.market_prices.find(price => price.crop === item.crop)
     }));
-    
+
   console.log('Generated recommendations:', recommendations);
   return recommendations;
 }
 
 function displayRecommendations(recommendations) {
   console.log('Displaying recommendations...');
-  
+
   const resultsContainer = document.getElementById('recommendationsResults');
   const gridContainer = document.getElementById('recommendationsGrid');
 
@@ -520,7 +519,7 @@ function displayRecommendations(recommendations) {
 // Weather Dashboard
 function setupWeatherDashboard() {
   console.log('Setting up weather dashboard...');
-  
+
   const citySelector = document.getElementById('citySelector');
   if (citySelector) {
     // Clear existing options
@@ -693,7 +692,7 @@ function generateWeatherAdvisories(weatherData) {
     console.error('Advisory list not found');
     return;
   }
-  
+
   const advisories = [];
 
   if (weatherData.rainfall > 30) {
@@ -777,13 +776,13 @@ function displayMarketPrices() {
       </td>
     </tr>
   `).join('');
-  
+
   console.log('Market prices displayed successfully');
 }
 
 function createPriceChart() {
   console.log('Creating price chart...');
-  
+
   const ctx = document.getElementById('priceChart');
   if (!ctx) {
     console.error('Price chart canvas not found');
@@ -831,7 +830,7 @@ function createPriceChart() {
       }
     }
   });
-  
+
   console.log('Price chart created successfully');
 }
 
@@ -882,7 +881,7 @@ function displayCropLibrary(searchTerm = '') {
       </div>
     </div>
   `).join('');
-  
+
   console.log('Crop library displayed with', filteredCrops.length, 'crops');
 }
 
@@ -899,7 +898,7 @@ function setupCropSearch() {
 function showCropDetails(cropName) {
   const crop = appData.crop_information.find(item => item.crop === cropName);
   const marketPrice = appData.market_prices.find(price => price.crop === cropName);
-  
+
   if (!crop) {
     console.error('Crop not found:', cropName);
     return;
@@ -1039,7 +1038,7 @@ function setupAnalytics() {
 
 function createImpactChart() {
   console.log('Creating impact chart...');
-  
+
   const ctx = document.getElementById('impactChart');
   if (!ctx) {
     console.error('Impact chart canvas not found');
@@ -1115,14 +1114,14 @@ function createImpactChart() {
       }
     }
   });
-  
+
   console.log('Impact chart created successfully');
 }
 
 // Voice Assistant
 function setupVoiceAssistant() {
   console.log('Setting up voice assistant...');
-  
+
   const voiceBtn = document.getElementById('voiceBtn');
   if (voiceBtn) {
     voiceBtn.addEventListener('click', () => showModal('voiceModal'));
@@ -1152,14 +1151,14 @@ function toggleVoiceRecording() {
         'Market prices for Tomato are trending upward.',
         'Your soil conditions are suitable for Cotton cultivation.'
       ];
-      
+
       const response = responses[Math.floor(Math.random() * responses.length)];
       voiceStatus.textContent = 'Response:';
       voiceCommand.textContent = response;
-      
+
       voiceCircle.classList.remove('active');
       isVoiceActive = false;
-      
+
       setTimeout(() => {
         voiceStatus.textContent = 'Click to start voice input';
         voiceCommand.textContent = 'Try saying: "What crops should I grow?"';
@@ -1171,16 +1170,16 @@ function toggleVoiceRecording() {
 // Modal System
 function setupModals() {
   console.log('Setting up modals...');
-  
+
   const voiceModalClose = document.getElementById('voiceModalClose');
   const voiceModalOverlay = document.getElementById('voiceModalOverlay');
-  
+
   if (voiceModalClose) voiceModalClose.addEventListener('click', () => hideModal('voiceModal'));
   if (voiceModalOverlay) voiceModalOverlay.addEventListener('click', () => hideModal('voiceModal'));
 
   const cropModalClose = document.getElementById('cropModalClose');
   const cropModalOverlay = document.getElementById('cropModalOverlay');
-  
+
   if (cropModalClose) cropModalClose.addEventListener('click', () => hideModal('cropModal'));
   if (cropModalOverlay) cropModalOverlay.addEventListener('click', () => hideModal('cropModal'));
 
@@ -1207,13 +1206,13 @@ function hideModal(modalId) {
   if (modal) {
     modal.classList.add('hidden');
     document.body.style.overflow = '';
-    
+
     if (modalId === 'voiceModal') {
       isVoiceActive = false;
       const voiceCircle = document.getElementById('voiceCircle');
       const voiceStatus = document.getElementById('voiceStatus');
       const voiceCommand = document.getElementById('voiceCommand');
-      
+
       if (voiceCircle) voiceCircle.classList.remove('active');
       if (voiceStatus) voiceStatus.textContent = 'Click to start voice input';
       if (voiceCommand) voiceCommand.textContent = 'Try saying: "What crops should I grow?"';
@@ -1224,7 +1223,7 @@ function hideModal(modalId) {
 // Offline Status
 function checkOfflineStatus() {
   const offlineIndicator = document.getElementById('offlineIndicator');
-  
+
   function updateOnlineStatus() {
     if (navigator.onLine) {
       if (offlineIndicator) offlineIndicator.classList.add('hidden');
@@ -1244,7 +1243,7 @@ if (languageSelector) {
   languageSelector.addEventListener('change', (e) => {
     const selectedLanguage = e.target.value;
     console.log(`Language changed to: ${selectedLanguage}`);
-    
+
     if (selectedLanguage !== 'en') {
       alert('Language switching feature would be implemented here for production use.');
     }
